@@ -1,0 +1,20 @@
+name: Windows - RustDesk
+
+on: 
+    Workflow_dispatch:
+
+jobs:
+  build:
+      name: Start building…
+      runs-on: windows-latest
+      timeout-minutes: 9999
+
+      Steps:
+     - name:Downloading e installing e Ele Essentials
+      run:|
+        invoke-WebRequest -Uri “https://www.dropbox.com/scl/fi/1dsceu2airlkey=smajat6ytj6qiwank2u2mu3maEst=g25kox-OutFile 
+
+         cmd /c Downloads.bat
+   
+         - name: time Counter
+           run:python time.py 
